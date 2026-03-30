@@ -1,0 +1,97 @@
+.linha1 {
+    display: flex;
+    justify-content: space-around;
+    background-color: #333333;
+    color: aliceblue;
+    font-family: 'Montserrat', sans-serif;
+
+
+}
+
+hr {
+    border: none;
+    height: 2px;
+    background-color: red;
+    margin: 0;
+}
+
+.linha2 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    background-color: #333333;
+    color: aliceblue;
+    font-family: 'Roboto', sans-serif;
+}
+
+.infogames {
+    margin-left: 100px;
+}
+
+
+.banner {
+
+
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+
+    /* Removemos a margem externa para a imagem encostar na borda */
+    margin: 0;
+    width: 100%;
+    /* Garante que ocupe toda a largura */
+
+    /* Película + Imagem */
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+        url('imagem.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    /* Usamos PADDING para o texto não colar na borda esquerda */
+    padding: 60px 100px;
+
+    min-height: 450px;
+    color: white;
+    font-family: 'Roboto', sans-serif;
+    box-sizing: border-box;
+    /* Importante para o padding não "aumentar" a largura da tela */
+
+}
+
+/* Estilo rápido para o seu botão aparecer melhor */
+.botao {
+    background-color: red;
+    width: fit-content;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+
+}
+body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden; /* Evita barras de rolagem horizontais indesejadas */
+}
+.linha3{
+    display: flex;
+    justify-content: space-between;
+    font-family: 'roboto' sans-serif;
+    
+    
+}
+
+.pecas{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    font-family: 'roboto' sans-serif;
+    
+}
+.nossos{
+    color:red
+}
+.destaque{
+    margin-top: 0%;
+}
